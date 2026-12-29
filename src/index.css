@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
+:root{font-family:Inter,sans-serif;color:#f5f5f5;background:#090a0c;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-width:320px;min-height:100vh;background:#090a0c}
+button,input{font:inherit}button{cursor:pointer}
+.app{min-height:100vh;background:radial-gradient(ellipse at 75% 10%,rgba(170,20,30,.09),transparent 35%),#090a0c}
+.navbar{min-height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;gap:25px;background:rgba(10,11,13,.97);border-bottom:1px solid #252528;position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:12px;background:none;border:0;color:white;text-align:left;flex-shrink:0}
+.brand-mark{width:43px;height:43px;display:grid;place-items:center;background:#d92332;font-family:'Barlow Condensed',sans-serif;font-size:24px;font-weight:900;transform:skew(-5deg)}
+.brand-name{font-size:15px;font-weight:900;letter-spacing:1px}.brand-name span,footer b{color:#e12b39}.brand-name small{display:block;color:#777;font-size:9px;letter-spacing:3px;margin-top:3px}
+.navbar nav{display:flex;gap:26px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.nav-link{background:none;border:0;color:#929296;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:32px 0;border-bottom:2px solid transparent}
+.nav-link:hover,.nav-link.active{color:white;border-bottom-color:#e12b39}
+.content{width:min(1120px,86%);min-height:calc(100vh - 150px);margin:auto;padding:75px 0}
+.welcome-section{position:relative;overflow:hidden;padding:70px 0 55px}.welcome-section:before{content:"";position:absolute;z-index:0;right:2%;top:10%;width:420px;height:420px;background:url('/ur-background.png') center/contain no-repeat;opacity:.10;pointer-events:none}
+.welcome-section>*{position:relative}.eyebrow,.tag{color:#e12b39;font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(54px,9vw,100px);line-height:.9;letter-spacing:1px;margin:17px 0 22px;font-weight:900}
+h1 span{color:#e12b39}.intro{max-width:560px;color:#a6a6ad;font-size:16px;line-height:1.8}
+.home-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}.action-button{background:#17181c;border:1px solid #303137;color:#eee;padding:13px 18px;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase}.action-button:hover{border-color:#e12b39;background:#211216}
+.credit{margin-top:85px;color:#777;font-size:10px;letter-spacing:2px}.credit strong{color:#eee}
+.page-heading{margin-bottom:32px}.page-heading h1{font-size:clamp(48px,7vw,72px);margin:12px 0}.page-heading p:last-child{color:#999;font-size:14px}
+.search{width:100%;max-width:440px;padding:14px 16px;background:#121317;border:1px solid #303137;color:white;outline:none;margin:0 0 24px}.search:focus{border-color:#d92332}
+.item-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
+.item-card,.news-card{background:linear-gradient(145deg,#151619,#101114);border:1px solid #292a30;padding:23px}
+.item-card h2,.news-card h2{font-family:'Barlow Condensed',sans-serif;font-size:29px;margin:13px 0 8px;text-transform:uppercase}
+.item-card p,.news-card p{color:#a1a1a8;font-size:13px;line-height:1.75}.tag{display:inline-block}
+.table-wrap{overflow-x:auto;border:1px solid #292a30;background:#121317}
+table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:17px 20px;border-bottom:1px solid #292a30;font-size:13px}th{color:#888;font-size:10px;letter-spacing:1.5px}td{color:#e5e5e7}.price{color:#e12b39;font-weight:800}
+.news-card{max-width:850px}.news-card p{margin:14px 0}.codes{margin-top:22px;padding:15px;background:#211216;border-left:3px solid #e12b39;color:#eee;font-size:12px;font-weight:800;letter-spacing:.5px}
+footer{border-top:1px solid #252528;padding:24px 7%;display:flex;justify-content:space-between;gap:15px;color:#777;font-size:10px;letter-spacing:1px}
+@media(max-width:760px){.navbar{padding:15px 5%;align-items:flex-start;flex-direction:column}.navbar nav{justify-content:flex-start;gap:17px}.nav-link{padding:8px 0}.content{width:90%;padding:45px 0}.welcome-section{padding:45px 0}.welcome-section:before{width:240px;height:240px;right:-20px;top:20%}footer{flex-direction:column}}
