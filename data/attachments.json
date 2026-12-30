@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Vertical Grip",
+      "attachment_type": "Underbarrel",
+      "description": "An Uncommon Underbarrel.",
+      "compatible_weapons": "All weapons.",
+      "stats": "-2% vertical recoil",
+      "image_url": "https://cdn.discordapp.com/attachments/1587187828876382380/1587188809282494574/vertical-grip.png?ex=6b360284&is=6b34b104&hm=d3a834723db71d0a503205b0c4f6c4f9ba645ac3a735a37f22df8ded2afbb793&",
+      "id": "7fc6e702-75f9-476f-a285-256bed84489f",
+      "created_at": "2026-12-30T11:50:40.459Z"
+    },
+    {
       "attachment_name": "Tactical Grip",
       "attachment_type": "Underbarrel",
       "description": "An Uncommon Underbarrel",
