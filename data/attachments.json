@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Dual Sight",
+      "attachment_type": "Sights",
+      "description": "A Legendary sight.",
+      "compatible_weapons": "All weapons.",
+      "stats": "+6% Zoom, Zoom toggle while aiming.",
+      "image_url": "https://media.discordapp.net/attachments/1587187707552080047/1587188013753176324/dual-sight.png?ex=6b3601c7&is=6b34b047&hm=1d3930d3fe96bc04ffb5485b09448ca2fb4b4938a0558bb5b659a05cfae5b6e1&format=webp&quality=lossless",
+      "id": "05308325-659f-43d8-b3b9-815bccb65884",
+      "created_at": "2026-12-30T11:41:32.943Z"
+    },
+    {
       "attachment_name": "Acog",
       "attachment_type": "Sights",
       "description": "An Epic Sight.",
