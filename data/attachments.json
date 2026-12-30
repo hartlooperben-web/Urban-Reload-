@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Collapsible Stock",
+      "attachment_type": "Stock",
+      "description": "A Mythic Stock.",
+      "compatible_weapons": "All weapons.",
+      "stats": "=20% Roll spead.",
+      "image_url": "https://media.discordapp.net/attachments/1587187828876382380/1587188751791292527/collapsible-stock.png?ex=6b360276&is=6b34b0f6&hm=02b51b89f09e3f2659a22313918c539c76908f1fd618f17d4991956945613118&format=webp&quality=lossless",
+      "id": "2cf4cb04-703d-4c03-8822-a3d4fe0e5af3",
+      "created_at": "2026-12-30T12:23:48.776Z"
+    },
+    {
       "attachment_name": "White Laser",
       "attachment_type": "Laser / Light",
       "description": "A Mythic Laser.",
