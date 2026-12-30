@@ -1489,7 +1489,7 @@ export default function App() {
                       required
                     />
 
-                    <label htmlFor="account-login-password">GITHUB TOKEN</label>
+                    <label htmlFor="account-login-password">PASSWORD</label>
 
                     <input
                       id="account-login-password"
@@ -1497,7 +1497,7 @@ export default function App() {
                       type="password"
                       value={password}
                       onChange={(event) => setPassword(event.target.value)}
-                      placeholder="GitHub token (repo contents: read/write)"
+                      placeholder="Enter your password"
                       required
                     />
 
@@ -2349,13 +2349,13 @@ export default function App() {
                     required
                   />
 
-                  <label htmlFor="admin-password">GITHUB TOKEN</label>
+                  <label htmlFor="admin-password">PASSWORD</label>
 
                   <input
                     id="admin-password"
                     className="search-input"
                     type="password"
-                    placeholder="GitHub token (repo contents: read/write)"
+                    placeholder="Enter your password"
                     value={password}
                     onChange={(event) => setPassword(event.target.value)}
                     autoComplete="current-password"
