@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Skeleton Grip",
+      "attachment_type": "UnderBarrel",
+      "description": "A Rare Underbarrel.",
+      "compatible_weapons": "All weapons.",
+      "stats": "+5% Move Speed While aiming.",
+      "image_url": "https://media.discordapp.net/attachments/1587187828876382380/1587188752399335566/skeleton-grip.png?ex=6b360277&is=6b34b0f7&hm=9e9521d315a720dc142bd8f7a0ca3d4ee57b9a9bd26dfb5df5dd0617586166ec&format=webp&quality=lossless",
+      "id": "f4a73727-559b-4d79-92b2-757cd851109d",
+      "created_at": "2026-12-30T11:59:41.696Z"
+    },
+    {
       "attachment_name": "Folding Grip",
       "attachment_type": "Underbarrel",
       "description": "A Common Underbarrel.",
