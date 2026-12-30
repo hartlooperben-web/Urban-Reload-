@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Double Laser",
+      "attachment_type": "Laser / Light",
+      "description": "A Legendary Laser.",
+      "compatible_weapons": "All weapons.",
+      "stats": "Shoot without aiming.",
+      "image_url": "https://media.discordapp.net/attachments/1587187815194562792/1587188677266776114/double-laser.png?ex=6b360265&is=6b34b0e5&hm=eef746ae23ef65975f8430253ace4cdc9a2046f4d44b25c19808562e2a9371e3&format=webp&quality=lossless",
+      "id": "8fc2d514-d9b2-4ec0-b841-05ea285da69d",
+      "created_at": "2026-12-30T12:22:22.579Z"
+    },
+    {
       "attachment_name": "Red Flashlight",
       "attachment_type": "Laser / Light",
       "description": "An Epic Light.",
