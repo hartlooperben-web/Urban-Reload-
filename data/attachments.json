@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Angled Grip",
+      "attachment_type": "Underbarrel",
+      "description": "A Common Underbarrel.",
+      "compatible_weapons": "All weapons.",
+      "stats": "+4% Draw Speed.",
+      "image_url": "https://cdn.discordapp.com/attachments/1587187828876382380/1587188109479772302/angled-grip.png?ex=6b3601dd&is=6b34b05d&hm=7d691ad2c5dedb1d9b7e2195a9c2fa0dc64d749e07b3a803cc525d5e7ea5c7c4&",
+      "id": "1fa4c609-340b-4285-a725-6eb4763ce97d",
+      "created_at": "2026-12-30T11:52:23.042Z"
+    },
+    {
       "attachment_name": "Vertical Grip",
       "attachment_type": "Underbarrel",
       "description": "An Uncommon Underbarrel.",
