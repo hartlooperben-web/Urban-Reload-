@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Flashlight",
+      "attachment_type": "Laser / Light",
+      "description": "A Rare Light.",
+      "compatible_weapons": "All weapons.",
+      "stats": "-8% spread while moving.",
+      "image_url": "https://cdn.discordapp.com/attachments/1587187815194562792/1587188677635870774/flashlight.png?ex=6b360265&is=6b34b0e5&hm=09876f4197472e1c9260cb1c8da084f4192df695062601097f89e2499ee9153b&",
+      "id": "d4b10fa4-6e0a-449f-8550-056edfdfaf77",
+      "created_at": "2026-12-30T12:19:40.459Z"
+    },
+    {
       "attachment_name": "Green Laser",
       "attachment_type": "Laser / Light",
       "description": "A Common Laser.",
