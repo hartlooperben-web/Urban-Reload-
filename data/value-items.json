@@ -1,6 +1,13 @@
 {
   "valueItems": [
     {
+      "item_name": "RPG",
+      "quantity_label": "1x",
+      "value_robux": 2,
+      "id": "8febcb1f-3648-4b16-9ac6-c695946b974d",
+      "created_at": "2026-12-30T21:54:37.970Z"
+    },
+    {
       "id": "v1",
       "item_name": "RPG",
       "quantity_label": "1x",
