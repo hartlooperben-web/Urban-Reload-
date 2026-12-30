@@ -938,6 +938,9 @@ export default function App() {
   }
 
   function handleLogout() {
+    if (authToken) {
+      fetch(`${API_URL}/api/auth/logout`, { method: "POST", headers: { Authorization: `Bearer ${authToken}` } }).catch(() => {});
+    }
     clearGithubSession();
     setAdminUser(null);
     setAuthToken("");
