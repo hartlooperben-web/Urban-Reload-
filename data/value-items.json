@@ -1,0 +1,46 @@
+{
+  "valueItems": [
+    {
+      "id": "v1",
+      "item_name": "RPG",
+      "quantity_label": "1x",
+      "value_robux": 999
+    },
+    {
+      "id": "v2",
+      "item_name": "Tickets",
+      "quantity_label": "5000x",
+      "value_robux": 5000
+    },
+    {
+      "id": "v3",
+      "item_name": "Tickets",
+      "quantity_label": "1000x",
+      "value_robux": 1000
+    },
+    {
+      "id": "v4",
+      "item_name": "Xmas RPG",
+      "quantity_label": "1x",
+      "value_robux": 2000
+    },
+    {
+      "id": "v5",
+      "item_name": "AWP",
+      "quantity_label": "1x",
+      "value_robux": 2000
+    },
+    {
+      "id": "v6",
+      "item_name": "Dragon",
+      "quantity_label": "1x",
+      "value_robux": 1000
+    },
+    {
+      "id": "v7",
+      "item_name": "Skin Packs",
+      "quantity_label": "1x",
+      "value_robux": 1200
+    }
+  ]
+}

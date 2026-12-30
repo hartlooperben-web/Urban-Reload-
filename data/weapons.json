@@ -1,0 +1,100 @@
+{
+  "weapons": [
+    {
+      "id": "1",
+      "weapon_name": "C6",
+      "magazine_capacity": 30,
+      "description": "The C6 is a pistol that can be found in all the gun crates.",
+      "weapon_type": "Pistols",
+      "image_url": ""
+    },
+    {
+      "id": "2",
+      "weapon_name": "Sawned-Off",
+      "magazine_capacity": 2,
+      "description": "The Sawned-off can be found in all the gun crates.",
+      "weapon_type": "Shotguns",
+      "image_url": ""
+    },
+    {
+      "id": "3",
+      "weapon_name": "Uzi",
+      "magazine_capacity": 30,
+      "description": "The Uzi can be found in all the gun crates.",
+      "weapon_type": "SMG",
+      "image_url": ""
+    },
+    {
+      "id": "4",
+      "weapon_name": "AK",
+      "magazine_capacity": 30,
+      "description": "The AK is a rifle that can be found in all the gun crates.",
+      "weapon_type": "Rifles",
+      "image_url": ""
+    },
+    {
+      "id": "5",
+      "weapon_name": "MP5",
+      "magazine_capacity": 30,
+      "description": "The MP5 can be found in all the gun crates.",
+      "weapon_type": "SMG",
+      "image_url": ""
+    },
+    {
+      "id": "6",
+      "weapon_name": "AUG",
+      "magazine_capacity": 30,
+      "description": "The AUG can be found in the third and second gun crate.",
+      "weapon_type": "Rifle",
+      "image_url": ""
+    },
+    {
+      "id": "7",
+      "weapon_name": "MK14",
+      "magazine_capacity": 30,
+      "description": "The MK14 can be found in the second and third gun crate.",
+      "weapon_type": "Rifles",
+      "image_url": ""
+    },
+    {
+      "id": "8",
+      "weapon_name": "M4",
+      "magazine_capacity": 30,
+      "description": "The M4 can be found in the second and third gun crate.",
+      "weapon_type": "Rifles",
+      "image_url": ""
+    },
+    {
+      "id": "9",
+      "weapon_name": "SPAS-12",
+      "magazine_capacity": 8,
+      "description": "The SPAS-12 can be found in the second and third gun crate.",
+      "weapon_type": "Shotguns",
+      "image_url": ""
+    },
+    {
+      "id": "10",
+      "weapon_name": "G36",
+      "magazine_capacity": 30,
+      "description": "The G36 can be found in the second and third gun crate.",
+      "weapon_type": "Rifles",
+      "image_url": ""
+    },
+    {
+      "id": "11",
+      "weapon_name": "VX-45",
+      "magazine_capacity": 30,
+      "description": "The VX-45 can be found in the second and third gun crate.",
+      "weapon_type": "SMG",
+      "image_url": ""
+    },
+    {
+      "id": "12",
+      "weapon_name": "M60",
+      "magazine_capacity": 30,
+      "description": "The M60 can be found in the second and third gun crate.",
+      "weapon_type": "Rifles",
+      "image_url": ""
+    }
+  ]
+}
