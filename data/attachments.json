@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Purple Laser",
+      "attachment_type": "Laser / Light",
+      "description": "An Epic Laser.",
+      "compatible_weapons": "All weapons.",
+      "stats": "+10% spread recovery.",
+      "image_url": "https://media.discordapp.net/attachments/1587187815194562792/1587188678805950464/purple-laser.png?ex=6b360265&is=6b34b0e5&hm=1c3d6ae3ed42da0e9a5e54f897a5cfb0411eb939bc536629e1298664860581f5&format=webp&quality=lossless",
+      "id": "a27dec03-01f2-4a70-8dfe-b746c1ea5c4e",
+      "created_at": "2026-12-30T12:21:05.434Z"
+    },
+    {
       "attachment_name": "Green Flashight",
       "attachment_type": "Laser / Light",
       "description": "An Epic Light.",
