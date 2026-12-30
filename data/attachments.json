@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "ELCAN Specter",
+      "attachment_type": "Sights",
+      "description": "A Common Sight.",
+      "compatible_weapons": "All weapons.",
+      "stats": "+6% Zoom.",
+      "image_url": "https://cdn.discordapp.com/attachments/1587187707552080047/1587188660485226617/elcan-specter.png?ex=6b360261&is=6b34b0e1&hm=fe710f88f36e383872d05cff4bcf4a54a2a4be87c5d32ad60db474bc310ee18f&",
+      "id": "fe77096c-91ea-494a-bf89-86e99b800070",
+      "created_at": "2026-12-30T11:27:24.674Z"
+    },
+    {
       "attachment_name": "3x Magnifier",
       "attachment_type": "Sights",
       "description": "A common Sight.",
