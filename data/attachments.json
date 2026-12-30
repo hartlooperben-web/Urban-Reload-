@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Red Dot",
+      "attachment_type": "Sights",
+      "description": "An Uncommon SIght.",
+      "compatible_weapons": "All weapons.",
+      "stats": "+3% Zoom.",
+      "image_url": "https://media.discordapp.net/attachments/1587187707552080047/1587188661802242108/red-dot.png?ex=6b360261&is=6b34b0e1&hm=069edfb57ee4c15f86e8e5f4cf3ce31833b304ed410bab02d7f24a78a6a380b5&format=webp&quality=lossless",
+      "id": "0947056a-811a-4164-ae7a-273056204092",
+      "created_at": "2026-12-30T11:25:44.039Z"
+    },
+    {
       "attachment_name": "Mini Red Dot",
       "attachment_type": "Sights",
       "description": "An uncommon Sight.",
