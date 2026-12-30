@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Bipod",
+      "attachment_type": "Underbarrel",
+      "description": "a Legendary Underbarrel.",
+      "compatible_weapons": "All weapons.",
+      "stats": "-20% bullet Spread.",
+      "image_url": "https://cdn.discordapp.com/attachments/1587187828876382380/1587188144971976865/bipod.png?ex=6b3601e6&is=6b34b066&hm=cb72dccd9945f4d77ae25aeac1cb18ee561657516b69bc77003721d2e7624b9d&",
+      "id": "3755d2a4-0e13-4d15-817e-58f70bc9470c",
+      "created_at": "2026-12-30T12:00:17.681Z"
+    },
+    {
       "attachment_name": "Skeleton Grip",
       "attachment_type": "UnderBarrel",
       "description": "A Rare Underbarrel.",
