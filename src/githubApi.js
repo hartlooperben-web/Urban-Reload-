@@ -31,6 +31,16 @@ async function readFile(key) {
   const content = new TextDecoder("utf-8").decode(bytes);
   return {data: JSON.parse(content), sha: meta.sha};
 }
+async function readPublicFile(key) {
+  const path = files[key];
+  // Public visitors read the published JSON directly, not the GitHub REST API.
+  // This avoids GitHub's 60-requests/hour unauthenticated API limit per IP.
+  const res = await nativeFetch(`https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${path}?_=${Date.now()}`, {
+    cache: "no-store"
+  });
+  if (!res.ok) throw new Error(`Could not read published data for ${path} (${res.status}).`);
+  return {data: await res.json()};
+}
 async function writeFile(key, data, message) {
   if (!token) throw new Error("Sign in with a GitHub token that has Contents: Read and write permission.");
   const path = files[key];
@@ -85,7 +95,7 @@ export async function githubFetch(input, init = {}) {
       const bits = path.split("/").filter(Boolean);
       const key = bits[1] === "admin" ? (bits[2] === "news" ? "news" : "users") : bits[1];
       if (!files[key]) return jsonResponse({error:"Unknown endpoint."},404);
-      const {data} = await readFile(key);
+      const {data} = method === "GET" ? await readPublicFile(key) : await readFile(key);
       const listKey = key === "value-items" ? "valueItems" : key === "users" ? "users" : key;
       const list = data[listKey] || [];
       const id = bits[bits.length - 1] !== key && bits[bits.length - 1] !== "news" && bits[bits.length - 1] !== "users" ? bits[bits.length - 1] : null;
