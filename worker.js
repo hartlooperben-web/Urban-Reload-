@@ -21,10 +21,26 @@ const sha256 = async value => {
   return Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, "0")).join("");
 };
 async function hashPassword(password, salt = randomToken()) {
-  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(password), "PBKDF2", false, ["deriveBits"]);
-  const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", salt: new TextEncoder().encode(salt), iterations: 210000, hash: "SHA-256" }, key, 256);
-  const hash = Array.from(new Uint8Array(bits), b => b.toString(16).padStart(2, "0")).join("");
-  return `pbkdf2:${salt}:${hash}`;
+  try {
+    const encoder = new TextEncoder();
+    const key = await crypto.subtle.importKey(
+      "raw",
+      encoder.encode(String(password)),
+      { name: "PBKDF2" },
+      false,
+      ["deriveBits"]
+    );
+    const bits = await crypto.subtle.deriveBits(
+      { name: "PBKDF2", salt: encoder.encode(salt), iterations: 210000, hash: "SHA-256" },
+      key,
+      256
+    );
+    const hash = Array.from(new Uint8Array(bits), b => b.toString(16).padStart(2, "0")).join("");
+    return `pbkdf2:${salt}:${hash}`;
+  } catch (error) {
+    console.error("Password hashing failed:", error?.name || "Error", error?.message || String(error));
+    throw error;
+  }
 }
 async function verifyPassword(password, stored) {
   const [scheme, salt, expected] = String(stored || "").split(":");
