@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Green Laser",
+      "attachment_type": "Laser / Light",
+      "description": "A Common Laser.",
+      "compatible_weapons": "All weapons.",
+      "stats": "+3% Spread Recovery.",
+      "image_url": "https://media.discordapp.net/attachments/1587187815194562792/1587188678407753791/green-laser.png?ex=6b360265&is=6b34b0e5&hm=ce6ece73c1ed918c4093350aeaf26d0198cf017bba7a2719e6457796e85303b5&format=webp&quality=lossless",
+      "id": "47f219f5-14a4-4b0c-8239-8529ca834322",
+      "created_at": "2026-12-30T12:19:03.584Z"
+    },
+    {
       "attachment_name": "Blue Laser",
       "attachment_type": "Laser / Light",
       "description": "A Common Laser.",
