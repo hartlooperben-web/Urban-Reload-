@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Compensator",
+      "attachment_type": "Muzzle",
+      "description": "An Uncommon Muzzle.",
+      "compatible_weapons": "All weapons.",
+      "stats": "-3% Horizontal Recoil.",
+      "image_url": "https://media.discordapp.net/attachments/1587188233886761181/1587188771533881407/compensator.png?ex=6b36027b&is=6b34b0fb&hm=62ebfe1659d3370ef823574473a276a4842e04bb883cc6441a6e12761cfba7b0&format=webp&quality=lossless",
+      "id": "aaeae9d1-3edb-409e-90f9-f6c1eb4394f3",
+      "created_at": "2026-12-30T11:42:42.868Z"
+    },
+    {
       "attachment_name": "Dual Sight",
       "attachment_type": "Sights",
       "description": "A Legendary sight.",
