@@ -14,21 +14,47 @@ const nativeFetch = window.fetch.bind(window);
 const jsonResponse = (data, status = 200) => new Response(JSON.stringify(data), {status, headers:{"Content-Type":"application/json"}});
 async function readFile(key) {
   const path = files[key];
-  const res = await nativeFetch(`${API}/${path}?ref=${BRANCH}`, {headers:{Accept:"application/vnd.github+json"}});
+  const res = await nativeFetch(`${API}/${path}?ref=${BRANCH}&_=${Date.now()}`, {
+    cache: "no-store",
+    headers: {
+      Accept: "application/vnd.github+json",
+      "Cache-Control": "no-cache",
+      "X-GitHub-Api-Version": "2022-11-28"
+    }
+  });
   if (!res.ok) throw new Error(`Could not read ${path} (${res.status}).`);
   const meta = await res.json();
-  const raw = await nativeFetch(meta.download_url);
+  const raw = await nativeFetch(meta.download_url, {cache:"no-store"});
+  if (!raw.ok) throw new Error(`Could not download ${path} (${raw.status}).`);
   return {data: await raw.json(), sha: meta.sha};
 }
 async function writeFile(key, data, message) {
   if (!token) throw new Error("Sign in with a GitHub token that has Contents: Read and write permission.");
   const path = files[key];
-  const current = await readFile(key);
   const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(data, null, 2) + "\n")));
-  const res = await nativeFetch(`${API}/${path}`, {method:"PUT", headers:{Authorization:`Bearer ${token}`,Accept:"application/vnd.github+json","Content-Type":"application/json","X-GitHub-Api-Version":"2022-11-28"},body:JSON.stringify({message,content:encoded,sha:current.sha,branch:BRANCH})});
-  const result = await res.json();
-  if (!res.ok) throw new Error(result.message || `GitHub save failed (${res.status}).`);
-  return result;
+  let lastError = null;
+  // GitHub may briefly return an older cached SHA. Re-read the current blob and retry conflicts.
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const current = await readFile(key);
+    const res = await nativeFetch(`${API}/${path}`, {
+      method:"PUT",
+      cache:"no-store",
+      headers:{
+        Authorization:`Bearer ${token}`,
+        Accept:"application/vnd.github+json",
+        "Content-Type":"application/json",
+        "X-GitHub-Api-Version":"2022-11-28",
+        "Cache-Control":"no-cache"
+      },
+      body:JSON.stringify({message,content:encoded,sha:current.sha,branch:BRANCH})
+    });
+    const result = await res.json();
+    if (res.ok) return result;
+    lastError = result.message || `GitHub save failed (${res.status}).`;
+    if (res.status !== 409 && res.status !== 422) throw new Error(lastError);
+    await new Promise(resolve => setTimeout(resolve, 350 * (attempt + 1)));
+  }
+  throw new Error(`GitHub could not save ${path} after refreshing its version. ${lastError || ""}`);
 }
 async function verifyToken(candidate) {
   const res = await nativeFetch("https://api.github.com/user", {headers:{Authorization:`Bearer ${candidate}`,Accept:"application/vnd.github+json"}});
