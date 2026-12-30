@@ -1,0 +1,304 @@
+{
+  "attachments": [
+    {
+      "id": "31",
+      "attachment_name": "Red Dot",
+      "attachment_type": "Sight",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/red-dot.png",
+      "rarity": "common"
+    },
+    {
+      "id": "32",
+      "attachment_name": "Mini Red Dot",
+      "attachment_type": "Sight",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/mini-red-dot.png",
+      "rarity": "common"
+    },
+    {
+      "id": "33",
+      "attachment_name": "Holographic",
+      "attachment_type": "Sight",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/holographic.png",
+      "rarity": "uncommon"
+    },
+    {
+      "id": "34",
+      "attachment_name": "ELCAN Specter",
+      "attachment_type": "Sight",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/elcan-specter.png",
+      "rarity": "uncommon"
+    },
+    {
+      "id": "35",
+      "attachment_name": "3x Magnifier",
+      "attachment_type": "Sight",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/3x-magnifier.png",
+      "rarity": "uncommon"
+    },
+    {
+      "id": "36",
+      "attachment_name": "ACOG",
+      "attachment_type": "Sight",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/acog.png",
+      "rarity": "epic"
+    },
+    {
+      "id": "37",
+      "attachment_name": "Dual Sight",
+      "attachment_type": "Sight",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/dual-sight.png",
+      "rarity": "legendary"
+    },
+    {
+      "id": "38",
+      "attachment_name": "Compensator",
+      "attachment_type": "Muzzle",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/compensator.png",
+      "rarity": "common"
+    },
+    {
+      "id": "39",
+      "attachment_name": "Muzzle Brake",
+      "attachment_type": "Muzzle",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/muzzle-brake.png",
+      "rarity": "uncommon"
+    },
+    {
+      "id": "40",
+      "attachment_name": "Suppressor",
+      "attachment_type": "Muzzle",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/suppressor.png",
+      "rarity": "legendary"
+    },
+    {
+      "id": "41",
+      "attachment_name": "Heavy Suppressor",
+      "attachment_type": "Muzzle",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/heavy-suppressor.png",
+      "rarity": "mythical"
+    },
+    {
+      "id": "42",
+      "attachment_name": "Red Laser",
+      "attachment_type": "Laser / Light",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/red-laser.png",
+      "rarity": "common"
+    },
+    {
+      "id": "43",
+      "attachment_name": "Green Laser",
+      "attachment_type": "Laser / Light",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/green-laser.png",
+      "rarity": "uncommon"
+    },
+    {
+      "id": "44",
+      "attachment_name": "Blue Laser",
+      "attachment_type": "Laser / Light",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/blue-laser.png",
+      "rarity": "uncommon"
+    },
+    {
+      "id": "45",
+      "attachment_name": "Flashlight",
+      "attachment_type": "Laser / Light",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/flashlight.png",
+      "rarity": "rare"
+    },
+    {
+      "id": "46",
+      "attachment_name": "Red Flashlight",
+      "attachment_type": "Laser / Light",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/red-flashlight.png",
+      "rarity": "epic"
+    },
+    {
+      "id": "47",
+      "attachment_name": "Green Flashlight",
+      "attachment_type": "Laser / Light",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/green-flashlight.png",
+      "rarity": "epic"
+    },
+    {
+      "id": "48",
+      "attachment_name": "Purple Laser",
+      "attachment_type": "Laser / Light",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/purple-laser.png",
+      "rarity": "epic"
+    },
+    {
+      "id": "49",
+      "attachment_name": "Double Laser",
+      "attachment_type": "Laser / Light",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/double-laser.png",
+      "rarity": "legendary"
+    },
+    {
+      "id": "50",
+      "attachment_name": "White Laser",
+      "attachment_type": "Laser / Light",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, Deagle, G15, G36, M4, M60, C6, MK14, MP5, SPAS-12, Sawed-Off, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/white-laser.png",
+      "rarity": "mythical"
+    },
+    {
+      "id": "51",
+      "attachment_name": "Vertical Grip",
+      "attachment_type": "Underbarrel",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, G36, M4, M60, MK14, MP5, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/vertical-grip.png",
+      "rarity": "common"
+    },
+    {
+      "id": "52",
+      "attachment_name": "Tactical Grip",
+      "attachment_type": "Underbarrel",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, G36, M4, M60, MK14, MP5, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/tactical-grip.png",
+      "rarity": "common"
+    },
+    {
+      "id": "53",
+      "attachment_name": "Angled Grip",
+      "attachment_type": "Underbarrel",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, G36, M4, M60, MK14, MP5, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/angled-grip.png",
+      "rarity": "uncommon"
+    },
+    {
+      "id": "54",
+      "attachment_name": "Folding Grip",
+      "attachment_type": "Underbarrel",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, G36, M4, M60, MK14, MP5, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/folding-grip.png",
+      "rarity": "uncommon"
+    },
+    {
+      "id": "55",
+      "attachment_name": "Skeleton Grip",
+      "attachment_type": "Underbarrel",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, G36, M4, M60, MK14, MP5, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/skeleton-grip.png",
+      "rarity": "rare"
+    },
+    {
+      "id": "56",
+      "attachment_name": "Bipod",
+      "attachment_type": "Underbarrel",
+      "description": "",
+      "compatible_weapons": "AK, AUG, AWP, DRAGON, G36, M4, M60, MK14, MP5, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/bipod.png",
+      "rarity": "legendary"
+    },
+    {
+      "id": "57",
+      "attachment_name": "Drum Mag",
+      "attachment_type": "Magazine",
+      "description": "",
+      "compatible_weapons": "AK, AUG, G15, G36, M4, M60, C6, MK14, MP5, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/drum-mag.png",
+      "rarity": "epic"
+    },
+    {
+      "id": "58",
+      "attachment_name": "Double Drum",
+      "attachment_type": "Magazine",
+      "description": "",
+      "compatible_weapons": "AK, AUG, G15, G36, M4, M60, C6, MK14, MP5, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/double-drum.png",
+      "rarity": "legendary"
+    },
+    {
+      "id": "59",
+      "attachment_name": "Double Mag",
+      "attachment_type": "Magazine",
+      "description": "",
+      "compatible_weapons": "AK, AUG, G36, M4, M60, MK14, MP5, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/double-mag.png",
+      "rarity": "mythical"
+    },
+    {
+      "id": "60",
+      "attachment_name": "Collapsible Stock",
+      "attachment_type": "Stock",
+      "description": "",
+      "compatible_weapons": "AK, G36, M4, M60, MK14, MP5, Uzi, VX-45",
+      "stats": "",
+      "image_url": "./images/attachments/collapsible-stock.png",
+      "rarity": "mythical"
+    }
+  ]
+}
