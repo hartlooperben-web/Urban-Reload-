@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Holographic",
+      "attachment_type": "Sights",
+      "description": "A Common Sight.",
+      "compatible_weapons": "All weapons.",
+      "stats": "+6% Zoom.",
+      "image_url": "https://media.discordapp.net/attachments/1587187707552080047/1587188660837556357/holographic.png?ex=6b360261&is=6b34b0e1&hm=bb14af49f9496f6c42b3a7d8e0f9274a49086ccb566281c9ed364378d5965cd1&format=webp&quality=lossless",
+      "id": "ffc79f37-1980-46e7-a450-c84b692b5393",
+      "created_at": "2026-12-30T11:28:00.237Z"
+    },
+    {
       "attachment_name": "ELCAN Specter",
       "attachment_type": "Sights",
       "description": "A Common Sight.",
