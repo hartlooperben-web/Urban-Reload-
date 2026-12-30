@@ -24,9 +24,13 @@ async function readFile(key) {
   });
   if (!res.ok) throw new Error(`Could not read ${path} (${res.status}).`);
   const meta = await res.json();
-  const raw = await nativeFetch(meta.download_url, {cache:"no-store"});
-  if (!raw.ok) throw new Error(`Could not download ${path} (${raw.status}).`);
-  return {data: await raw.json(), sha: meta.sha};
+  if (!meta.content || meta.encoding !== "base64") {
+    throw new Error(`GitHub returned no readable content for ${path}.`);
+  }
+  const binary = atob(meta.content.replace(/\\s/g, ""));
+  const bytes = Uint8Array.from(binary, character => character.charCodeAt(0));
+  const content = new TextDecoder("utf-8").decode(bytes);
+  return {data: JSON.parse(content), sha: meta.sha};
 }
 async function writeFile(key, data, message) {
   if (!token) throw new Error("Sign in with a GitHub token that has Contents: Read and write permission.");
