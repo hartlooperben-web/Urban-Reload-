@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "3x Magnifier",
+      "attachment_type": "Sights",
+      "description": "A common Sight.",
+      "compatible_weapons": "All weapons.",
+      "stats": "+6% Zoom.",
+      "image_url": "https://cdn.discordapp.com/attachments/1587187707552080047/1587794011890913360/image.png?ex=6b363be8&is=6b34ea68&hm=0039503a78228ac8028750e6de2621374b5e2cdfd32bba9fe1f1eace3bbc038f&",
+      "id": "2e613e5b-db73-486f-803a-eea2ca36dd71",
+      "created_at": "2026-12-30T11:26:40.026Z"
+    },
+    {
       "attachment_name": "Red Dot",
       "attachment_type": "Sights",
       "description": "An Uncommon SIght.",
