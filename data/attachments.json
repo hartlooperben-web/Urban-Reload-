@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Muzzle Brake",
+      "attachment_type": "Muzzle",
+      "description": "A Common Muzzle.",
+      "compatible_weapons": "All weapons.",
+      "stats": "-4% vertical recoil.",
+      "image_url": "https://media.discordapp.net/attachments/1587188233886761181/1587188772330668222/muzzle-brake.png?ex=6b36027b&is=6b34b0fb&hm=7b606cbe11aa44d2b21a264952468eef93ad555e0577780beedfe7d344926869&format=webp&quality=lossless",
+      "id": "ed0ed98a-f282-4f88-a87c-f2a08877536f",
+      "created_at": "2026-12-30T11:43:37.931Z"
+    },
+    {
       "attachment_name": "Compensator",
       "attachment_type": "Muzzle",
       "description": "An Uncommon Muzzle.",
