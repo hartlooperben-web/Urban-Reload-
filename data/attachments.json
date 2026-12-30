@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Heavy Suppressor",
+      "attachment_type": "Muzzle",
+      "description": "A Mythic Muzzle.",
+      "compatible_weapons": "All weapons.",
+      "stats": "Silenced, no flash , +50% range , -90% damage drop-off , -10% recoil",
+      "image_url": "https://media.discordapp.net/attachments/1587188233886761181/1587188771923828860/heavy-suppressor.png?ex=6b36027b&is=6b34b0fb&hm=c340cb03c7d7ab027b0336059b44b14e564f06418d5c45c7e8372398c6add97a&format=webp&quality=lossless",
+      "id": "c17b4e03-3d46-42bf-8c4e-4c2bc4dd9a4e",
+      "created_at": "2026-12-30T11:48:57.823Z"
+    },
+    {
       "attachment_name": "Suppressor",
       "attachment_type": "Muzzle",
       "description": "A Legendary Muzzle.",
