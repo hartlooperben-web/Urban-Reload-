@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Suppressor",
+      "attachment_type": "Muzzle",
+      "description": "A Legendary Muzzle.",
+      "compatible_weapons": "All weapons.",
+      "stats": "Silenced, No Flash, -10% recoil.",
+      "image_url": "https://media.discordapp.net/attachments/1587188233886761181/1587188772645109801/suppressor.png?ex=6b36027b&is=6b34b0fb&hm=27ee0c02ca00d97189f6fa6d28d074bfec5281971f99cb73a38b639b9fe00ff3&format=webp&quality=lossless",
+      "id": "1cbf2f32-4dd2-408a-aef2-4d48691b6588",
+      "created_at": "2026-12-30T11:44:25.508Z"
+    },
+    {
       "attachment_name": "Muzzle Brake",
       "attachment_type": "Muzzle",
       "description": "A Common Muzzle.",
