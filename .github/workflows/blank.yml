@@ -31,6 +31,11 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Prepare public wiki data
+        run: |
+          mkdir -p public/data
+          cp data/weapons.json data/attachments.json data/value-items.json data/news.json public/data/
+
       - name: Build website
         run: npm run build
 
