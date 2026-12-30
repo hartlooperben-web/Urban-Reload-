@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Red Flashlight",
+      "attachment_type": "Laser / Light",
+      "description": "An Epic Light.",
+      "compatible_weapons": "All weapons.",
+      "stats": "-12% Spread while moving.",
+      "image_url": "https://cdn.discordapp.com/attachments/1587187815194562792/1587188724637241435/red-flashlight.png?ex=6b360270&is=6b34b0f0&hm=e13f0f1ece4d8f13fd689254b94a34eeb0108a60895e9de1245ba63aacbbbb98&",
+      "id": "e926d042-124b-4c92-bca8-7db668a6d5a2",
+      "created_at": "2026-12-30T12:21:46.417Z"
+    },
+    {
       "attachment_name": "Purple Laser",
       "attachment_type": "Laser / Light",
       "description": "An Epic Laser.",
