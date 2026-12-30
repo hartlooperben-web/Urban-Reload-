@@ -18,7 +18,6 @@ async function readFile(key) {
     cache: "no-store",
     headers: {
       Accept: "application/vnd.github+json",
-      "Cache-Control": "no-cache",
       "X-GitHub-Api-Version": "2022-11-28"
     }
   });
@@ -48,7 +47,6 @@ async function writeFile(key, data, message) {
         Accept:"application/vnd.github+json",
         "Content-Type":"application/json",
         "X-GitHub-Api-Version":"2022-11-28",
-        "Cache-Control":"no-cache"
       },
       body:JSON.stringify({message,content:encoded,sha:current.sha,branch:BRANCH})
     });
