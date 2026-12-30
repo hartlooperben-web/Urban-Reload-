@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Acog",
+      "attachment_type": "Sights",
+      "description": "An Epic Sight.",
+      "compatible_weapons": "All weapons.",
+      "stats": "+67% Zoom.",
+      "image_url": "https://cdn.discordapp.com/attachments/1587187707552080047/1587190118760845413/acog.png?ex=6b3603bc&is=6b34b23c&hm=a934d54d146d71fa9606e692de3afd380736099bbde535c9ce7b37c893268c0f&",
+      "id": "c01627b2-41b0-499c-8312-581161a72a42",
+      "created_at": "2026-12-30T11:33:12.119Z"
+    },
+    {
       "attachment_name": "Holographic",
       "attachment_type": "Sights",
       "description": "A Common Sight.",
