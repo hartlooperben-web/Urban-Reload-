@@ -6,9 +6,9 @@ const json = (data, status = 200) => new Response(JSON.stringify(data), {
 const roles = ["visitor", "editor", "admin", "super_admin"];
 const permissionsByRole = {
   visitor: {},
-  editor: { editWeapons: true, editTrading: true },
-  admin: { manageNews: true, manageVisitors: true },
-  super_admin: { manageAccounts: true, manageWebsite: true, editWeapons: true, editTrading: true, manageNews: true, manageVisitors: true },
+  editor: { editWeapons: true, editTrading: true, manageAttachments: true },
+  admin: { manageNews: true, manageVisitors: true, manageAttachments: true },
+  super_admin: { manageAccounts: true, manageWebsite: true, editWeapons: true, editTrading: true, manageNews: true, manageVisitors: true, manageAttachments: true },
 };
 
 const randomId = () => crypto.randomUUID();
@@ -57,7 +57,7 @@ async function listRows(env, table, order = "created_at DESC") {
 }
 const tableInfo = {
   weapons: { table: "weapons", key: "weapons", fields: ["weapon_name", "magazine_capacity", "description", "weapon_type", "image_url"], permission: "editWeapons" },
-  attachments: { table: "attachments", key: "attachments", fields: ["attachment_name", "attachment_type", "description", "compatible_weapons", "stats", "image_url"], permission: "editWeapons" },
+  attachments: { table: "attachments", key: "attachments", fields: ["attachment_name", "attachment_type", "description", "compatible_weapons", "stats", "image_url"], permission: "manageAttachments" },
   "value-items": { table: "value_items", key: "valueItems", fields: ["item_name", "quantity_label", "value_robux"], permission: "editTrading" },
   news: { table: "news", key: "news", fields: ["title", "content", "status"], permission: "manageNews" },
 };
@@ -115,6 +115,17 @@ async function handleApi(request, env) {
       return json({ error: msg.includes("UNIQUE") ? "That username or email is already registered." : "Could not create account." }, 400);
     }
     return json({ success: true, message: "Account created successfully." }, 201);
+  }
+
+  if (path === "/api/auth/bootstrap" && method === "POST") {
+    if (!env.BOOTSTRAP_SECRET || String(body.secret || "") !== env.BOOTSTRAP_SECRET) return json({ error: "Invalid setup secret." }, 403);
+    const count = await env.DB.prepare("SELECT COUNT(*) AS count FROM users").first();
+    if (Number(count?.count || 0) > 0) return json({ error: "Initial administrator has already been created." }, 409);
+    const password = String(body.password || "");
+    if (password.length < 12) return json({ error: "Choose an administrator password with at least 12 characters." }, 400);
+    const id = randomId();
+    await env.DB.prepare("INSERT INTO users (id, username, email, password_hash, role) VALUES (?, ?, ?, ?, ?)").bind(id, "Fishy", "fishy-admin@local.invalid", await hashPassword(password), "super_admin").run();
+    return json({ success: true, username: "Fishy", role: "super_admin" }, 201);
   }
 
   if (path === "/api/auth/login" && method === "POST") {
