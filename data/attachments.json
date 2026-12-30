@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Green Flashight",
+      "attachment_type": "Laser / Light",
+      "description": "An Epic Light.",
+      "compatible_weapons": "All weapons.",
+      "stats": "-12% Spread while moving.",
+      "image_url": "https://media.discordapp.net/attachments/1587187815194562792/1587188678034456648/green-flashlight.png?ex=6b360265&is=6b34b0e5&hm=abe068b66a50f02c7970b0a1239ca3f70cd3415bdc2cf9fe570813ede714d9d8&format=webp&quality=lossless",
+      "id": "234be54d-11a4-477c-93ae-8b65d8282b7b",
+      "created_at": "2026-12-30T12:20:28.065Z"
+    },
+    {
       "attachment_name": "Flashlight",
       "attachment_type": "Laser / Light",
       "description": "A Rare Light.",
