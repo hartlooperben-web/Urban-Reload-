@@ -1,6 +1,16 @@
 {
   "attachments": [
     {
+      "attachment_name": "Red laser",
+      "attachment_type": "Laser / Light",
+      "description": "An Uncommon Laser.",
+      "compatible_weapons": "All weapons.",
+      "stats": "+2% Spread recovery.",
+      "image_url": "https://media.discordapp.net/attachments/1587187815194562792/1587188725098487949/red-laser.png?ex=6b360270&is=6b34b0f0&hm=fdbbf77e46d601e28b775631fca72439a53b85eb1fd93f94289269c3a6631ce6&format=webp&quality=lossless",
+      "id": "74931d42-3259-43ab-b09b-61e454f7a89f",
+      "created_at": "2026-12-30T12:17:22.389Z"
+    },
+    {
       "attachment_name": "Bipod",
       "attachment_type": "Underbarrel",
       "description": "a Legendary Underbarrel.",
