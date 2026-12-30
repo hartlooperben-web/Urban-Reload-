@@ -35,9 +35,9 @@ async function readPublicFile(key) {
   const path = files[key];
   // Public visitors read the published JSON directly, not the GitHub REST API.
   // This avoids GitHub's 60-requests/hour unauthenticated API limit per IP.
-  const res = await nativeFetch(`https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${path}?_=${Date.now()}`, {
-    cache: "no-store"
-  });
+  const fileName = path.split("/").pop();
+  const url = new URL(`./data/${fileName}`, location.href);
+  const res = await nativeFetch(url);
   if (!res.ok) throw new Error(`Could not read published data for ${path} (${res.status}).`);
   return {data: await res.json()};
 }
@@ -84,8 +84,15 @@ export async function githubFetch(input, init = {}) {
   try {
     if (path === "/api/auth/login" && method === "POST") {
       const who = await verifyToken(body.password);
+      if ((who.login || "").toLowerCase() !== OWNER.toLowerCase()) {
+        clearGithubSession();
+        throw new Error("Only the repository owner account can sign in to the Admin Panel.");
+      }
       const repo = await nativeFetch(`https://api.github.com/repos/${OWNER}/${REPO}`, {headers:{Authorization:`Bearer ${token}`,Accept:"application/vnd.github+json"}});
-      if (!repo.ok) throw new Error("Token is valid, but cannot access the Urban Reload repository.");
+      if (!repo.ok) {
+        clearGithubSession();
+        throw new Error("Token is valid, but cannot access the Urban Reload repository.");
+      }
       return jsonResponse({token:"github-session",user:{id:who.login,username:body.username || who.login,role:"super_admin"}});
     }
     if (path === "/api/auth/permissions") return jsonResponse({permissions:{manageAccounts:true,manageWebsite:true,editWeapons:true,editTrading:true,manageNews:true,manageVisitors:true}});
@@ -95,7 +102,10 @@ export async function githubFetch(input, init = {}) {
       const bits = path.split("/").filter(Boolean);
       const key = bits[1] === "admin" ? (bits[2] === "news" ? "news" : "users") : bits[1];
       if (!files[key]) return jsonResponse({error:"Unknown endpoint."},404);
-      const {data} = method === "GET" ? await readPublicFile(key) : await readFile(key);
+      if (method === "GET" && key === "users" && !token) {
+        return jsonResponse({error:"Please sign in first."},401);
+      }
+      const {data} = method === "GET" && !token ? await readPublicFile(key) : await readFile(key);
       const listKey = key === "value-items" ? "valueItems" : key === "users" ? "users" : key;
       const list = data[listKey] || [];
       const id = bits[bits.length - 1] !== key && bits[bits.length - 1] !== "news" && bits[bits.length - 1] !== "users" ? bits[bits.length - 1] : null;
